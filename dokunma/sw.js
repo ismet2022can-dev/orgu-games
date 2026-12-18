@@ -1,5 +1,5 @@
 // Dokunma! – çevrimdışı önbellek / offline cache (otomatik üretildi)
-const ONEK = 'dokunma-', CACHE = ONEK + 'eaceda2ed6';
+const ONEK = 'dokunma-', CACHE = ONEK + 'b8173f4b00';
 const DOSYALAR = ["./", "index.html", "gizlilik.html", "manifest.webmanifest", "ikon-192.png", "ikon-512.png", "apple-touch-icon.png", "favicon-32.png"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(DOSYALAR)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith(ONEK) && x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
