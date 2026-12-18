@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://ismet2022can-dev.github.io/orgu-games/sitemap.xml

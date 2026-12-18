@@ -51,10 +51,54 @@ h1,h2,h3,.baslik{font-family:"Archivo Black","DM Sans",system-ui,sans-serif;font
 .ust .oyna-k{padding:10px 18px;border-radius:999px;background:var(--saffron);color:var(--deeper);font-weight:800;font-size:15px;box-shadow:0 3px 0 #c68a14}
 @media (max-width:900px){.menu{display:none}.ust .kap{gap:12px}.marka img{height:48px}.ust .oyna-k{margin-left:auto}}
 @media (max-width:420px){.ust .oyna-k{display:none}.dil{margin-left:auto}}
+/* MOBİL MENÜ */
+.hamb{display:none;width:44px;height:44px;border:0;border-radius:12px;background:#0B6E6E14;place-items:center;color:var(--deep)}
+.hamb span{display:block;width:20px;height:2.5px;border-radius:2px;background:currentColor;box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor;transition:transform .25s,box-shadow .25s}
+.ust.acik .hamb span{transform:rotate(45deg);box-shadow:0 0 0 currentColor,0 0 0 currentColor}
+.ust.acik .hamb span::after{content:"";display:block;width:20px;height:2.5px;border-radius:2px;background:currentColor;transform:rotate(-90deg)}
+.mmenu{display:none}
+@media (max-width:900px){.hamb{display:grid}
+ .mmenu{display:grid;gap:4px;position:absolute;left:0;right:0;top:100%;padding:10px 20px 20px;background:var(--cream);border-bottom:1px solid var(--line);box-shadow:0 20px 30px -24px rgba(7,59,59,.55);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+ .ust.acik .mmenu{opacity:1;transform:none;visibility:visible}
+ .mmenu a{padding:14px 12px;border-radius:12px;font-weight:700;font-size:18px;color:var(--deep)}
+ .mmenu a:hover,.mmenu a:focus-visible{background:#0B6E6E12}
+ .mmenu .dugme{justify-content:center;margin-top:8px}}
+/* PORTAL ETİKETİ */
+.kart .oyna small{font-weight:700;font-size:12px;opacity:.75;margin-left:2px}
+.sayilar{display:flex;flex-wrap:wrap;gap:10px 26px;margin:26px 0 0;padding:0;list-style:none}
+.sayilar li{display:flex;flex-direction:column}
+.sayilar b{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:30px;color:var(--deep);line-height:1}
+.sayilar span{font-size:14px;color:var(--soft);font-weight:600}
+/* NEREDE OYNANIR */
+.portallar{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:34px}
+.portal{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:var(--r);background:#fff;box-shadow:0 1px 0 var(--line),0 14px 30px -24px rgba(7,59,59,.55);transition:transform .25s}
+a.portal:hover{transform:translateY(-4px)}
+.portal h3{font-size:22px;color:var(--deep)}
+.portal p{margin:0;color:var(--soft);font-size:15px}
+.durum{align-self:flex-start;padding:5px 11px;border-radius:999px;font-weight:800;font-size:12.5px;letter-spacing:.02em}
+.durum.yesil{background:#DCF3E6;color:#11643a}.durum.sari{background:#FDEFC8;color:#8a5a00}.durum.gri{background:#eef0ee;color:#5b6b69}
+.portal .git{margin-top:auto;font-weight:800;color:var(--teal);font-size:15px}
+
+/* ŞİŞ İMLEÇ */
+@media (pointer:fine){
+ html,body{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2236%22%20height%3D%2236%22%20viewBox%3D%220%200%2036%2036%22%3E%3Cg%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M3%203%20L30%2015%22%20stroke%3D%22%23052a2a%22%20stroke-width%3D%225%22/%3E%3Cpath%20d%3D%22M3%203%20L30%2015%22%20stroke%3D%22%23F2B134%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M3%203%20L15%2030%22%20stroke%3D%22%23052a2a%22%20stroke-width%3D%225%22/%3E%3Cpath%20d%3D%22M3%203%20L15%2030%22%20stroke%3D%22%23F7D6B1%22%20stroke-width%3D%223%22/%3E%3C/g%3E%3Ccircle%20cx%3D%2230.5%22%20cy%3D%2215.2%22%20r%3D%223.4%22%20fill%3D%22%23F2B134%22%20stroke%3D%22%23052a2a%22%20stroke-width%3D%221.5%22/%3E%3Ccircle%20cx%3D%2215.2%22%20cy%3D%2230.5%22%20r%3D%223.4%22%20fill%3D%22%23F7D6B1%22%20stroke%3D%22%23052a2a%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M11%209%20q4%203%201%207%20q-1%203%203%204%22%20fill%3D%22none%22%20stroke%3D%22%23E2725B%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E") 3 3,auto}
+ a,button,[role=button],.cip,.kart,label{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2236%22%20height%3D%2236%22%20viewBox%3D%220%200%2036%2036%22%3E%3Cg%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M3%203%20L30%2015%22%20stroke%3D%22%23052a2a%22%20stroke-width%3D%225%22/%3E%3Cpath%20d%3D%22M3%203%20L30%2015%22%20stroke%3D%22%23F2B134%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M3%203%20L15%2030%22%20stroke%3D%22%23052a2a%22%20stroke-width%3D%225%22/%3E%3Cpath%20d%3D%22M3%203%20L15%2030%22%20stroke%3D%22%230B6E6E%22%20stroke-width%3D%223%22/%3E%3C/g%3E%3Ccircle%20cx%3D%2230.5%22%20cy%3D%2215.2%22%20r%3D%223.4%22%20fill%3D%22%23F2B134%22%20stroke%3D%22%23052a2a%22%20stroke-width%3D%221.5%22/%3E%3Ccircle%20cx%3D%2215.2%22%20cy%3D%2230.5%22%20r%3D%223.4%22%20fill%3D%22%230B6E6E%22%20stroke%3D%22%23052a2a%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M11%209%20q4%203%201%207%20q-1%203%203%204%22%20fill%3D%22none%22%20stroke%3D%22%23E2725B%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E") 3 3,pointer}
+ input,textarea{cursor:text}
+}
+.ilmek{position:fixed;left:0;top:0;width:64px;height:64px;margin:-32px 0 0 -32px;pointer-events:none;z-index:9999}
+.ilmek .s1,.ilmek .s2{transform-origin:32px 32px;transition:transform .22s cubic-bezier(.3,1.6,.5,1)}
+.ilmek .s1{transform:rotate(-28deg)}.ilmek .s2{transform:rotate(28deg)}
+.ilmek.carp .s1{transform:rotate(14deg)}.ilmek.carp .s2{transform:rotate(-14deg)}
+.ilmek .il{stroke-dasharray:60;stroke-dashoffset:60;transition:stroke-dashoffset .35s .12s ease-out}
+.ilmek.carp .il{stroke-dashoffset:0}
+.ilmek.git{opacity:0;transform:translateY(-14px) scale(.85);transition:opacity .45s,transform .45s}
+/* YUKARI */
+.yukari{position:fixed;right:18px;bottom:18px;z-index:40;width:48px;height:48px;border-radius:50%;border:0;background:var(--deep);color:var(--cream);display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(7,59,59,.7);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s}
+.yukari.gor{opacity:1;visibility:visible;transform:none}
 
 /* HERO */
 .hero{position:relative;background:var(--knit),radial-gradient(1200px 600px at 85% -10%,#F7D6B166,transparent 60%),var(--cream);overflow:hidden}
-.hero .kap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:72px 0 96px}
+.hero .kap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:52px 0 84px}
 .rozet{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 8px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:700;font-size:14px;color:var(--teal);box-shadow:0 4px 14px -10px rgba(7,59,59,.4)}
 .rozet i{width:22px;height:22px;border-radius:50%;background:var(--teal);display:grid;place-items:center;color:var(--cream);font-style:normal;font-size:12px}
 .hero h1{font-size:clamp(44px,6.6vw,88px);color:var(--deep);margin:22px 0 20px}
@@ -229,12 +273,22 @@ footer a:hover{color:var(--saffron)}
     <nav class="menu" aria-label="Ana menü">
       <a href="#one-cikan"><span lang="tr">Öne çıkanlar</span><span lang="en">Featured</span></a>
       <a href="#oyunlar"><span lang="tr">Oyunlar</span><span lang="en">Games</span></a>
+      <a href="#nerede"><span lang="tr">Nerede oynanır?</span><span lang="en">Where to play</span></a>
       <a href="#mobil"><span lang="tr">Mobil</span><span lang="en">Mobile</span></a>
       <a href="#studyo"><span lang="tr">Stüdyo</span><span lang="en">Studio</span></a>
     </nav>
     <div class="dil" role="group" aria-label="Dil / Language"><button data-dil="tr" aria-pressed="true">TR</button><button data-dil="en" aria-pressed="false">EN</button></div>
     <a class="oyna-k" href="#oyunlar"><span lang="tr">Oyna</span><span lang="en">Play</span></a>
+    <button class="hamb" id="hamb" aria-expanded="false" aria-controls="mmenu"><span></span><b class="gizli"><span lang="tr">Menü</span><span lang="en">Menu</span></b></button>
   </div>
+  <nav class="mmenu" id="mmenu" aria-label="Mobil menü">
+    <a href="#one-cikan"><span lang="tr">Öne çıkanlar</span><span lang="en">Featured</span></a>
+    <a href="#oyunlar"><span lang="tr">Tüm oyunlar</span><span lang="en">All games</span></a>
+    <a href="#nerede"><span lang="tr">Nerede oynanır?</span><span lang="en">Where to play</span></a>
+    <a href="#mobil"><span lang="tr">Mobil</span><span lang="en">Mobile</span></a>
+    <a href="#studyo"><span lang="tr">Stüdyo</span><span lang="en">Studio</span></a>
+    <a class="dugme sari" href="#oyunlar"><span lang="tr">Hemen oyna</span><span lang="en">Play now</span></a>
+  </nav>
 </header>
 
 <main>
@@ -252,6 +306,11 @@ footer a:hover{color:var(--saffron)}
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span lang="tr">İndirme yok</span><span lang="en">No download</span></li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span lang="tr">Hesap yok</span><span lang="en">No account</span></li>
         <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span lang="tr">Telefon, tablet, bilgisayar</span><span lang="en">Phone, tablet, desktop</span></li>
+      </ul>
+      <ul class="sayilar">
+        <li><b>25</b><span lang="tr">oyun</span><span lang="en">games</span></li>
+        <li><b>20</b><span lang="tr">oyun şimdi oynanabilir</span><span lang="en">playable now</span></li>
+        <li><b>TR · EN</b><span lang="tr">iki dil</span><span lang="en">two languages</span></li>
       </ul>
     </div>
     <div class="deste belir" aria-hidden="true">
@@ -342,121 +401,121 @@ footer a:hover{color:var(--saffron)}
   <div class="kapak"><img src="img/miyav-kasabasi.webp" data-en-src="img/miyav-kasabasi-en.webp" alt="Miyav Kasabası" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Birleştir</span><span lang="en">Merge</span></span></div>
   <h3><span lang="tr">Miyav Kasabası</span><span lang="en">Meow Town</span></h3>
   <p><span lang="tr">Aynı kedileri birleştir, 24 cinsi keşfet, kedilerin altın kazansın, kasaban büyüsün. Sen yokken bile!</span><span lang="en">Merge matching cats, discover 24 breeds, let your cats earn coins and grow your town. Even while you are away!</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Miyav Kasabası: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/eay6dmhardi3hr" target="_blank" rel="noopener" data-g="birlestir" data-ad="mercan koyu coral cove">
   <div class="kapak"><img src="img/mercan-koyu.webp" data-en-src="img/mercan-koyu-en.webp" alt="Mercan Koyu" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Birleştir</span><span lang="en">Merge</span></span></div>
   <h3><span lang="tr">Mercan Koyu</span><span lang="en">Coral Cove</span></h3>
   <p><span lang="tr">Balıkları birleştir, 24 deniz canlısını keşfet, koyunu mercanlarla büyüt. Sen yokken bile altın kazan!</span><span lang="en">Merge fish, discover 24 sea creatures and grow your cove with corals. Earn coins even while you are away!</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Mercan Koyu: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/w4riktf7w4kv33" target="_blank" rel="noopener" data-g="io" data-ad="kartopu.io snowball.io">
   <div class="kapak"><img src="img/kartopu-io.webp" data-en-src="img/kartopu-io-en.webp" alt="Kartopu.io" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">.io</span><span lang="en">.io</span></span></div>
   <h3><span lang="tr">Kartopu.io</span><span lang="en">Snowball.io</span></h3>
   <p><span lang="tr">Kartopunu yuvarla, büyü, rakipleri adadan it!</span><span lang="en">Roll your snowball, grow and push your rivals off the island!</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Kartopu.io: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/53d5l7ztbw3tuy" target="_blank" rel="noopener" data-g="io" data-ad="arı sürüsü.io bee swarm.io">
   <div class="kapak"><img src="img/ari-surusu-io.webp" data-en-src="img/ari-surusu-io-en.webp" alt="Arı Sürüsü.io" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">.io</span><span lang="en">.io</span></span></div>
   <h3><span lang="tr">Arı Sürüsü.io</span><span lang="en">Bee Swarm.io</span></h3>
   <p><span lang="tr">Çiçekleri boya, sürünü büyüt, küçük sürüleri yut. Büyüklerden kaç!</span><span lang="en">Paint the flowers, grow your swarm, swallow smaller swarms. Run from the big ones!</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Arı Sürüsü.io: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/5u4aqxy7ij6ev4" target="_blank" rel="noopener" data-g="io" data-ad="yankı.io echo.io">
   <div class="kapak"><img src="img/yanki-io.webp" data-en-src="img/yanki-io-en.webp" alt="Yankı.io" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">.io</span><span lang="en">.io</span></span></div>
   <h3><span lang="tr">Yankı.io</span><span lang="en">Echo.io</span></h3>
   <p><span lang="tr">Karanlık mağarada yankınla gör, kristal topla, büyü. Ama her yankı yerini ele verir.</span><span lang="en">See with your echo in a dark cave, collect crystals, grow. But every echo gives you away.</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Yankı.io: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/yk56tosvgrl225" target="_blank" rel="noopener" data-g="io" data-ad="feromon.io pheromone.io">
   <div class="kapak"><img src="img/feromon-io.webp" data-en-src="img/feromon-io-en.webp" alt="Feromon.io" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">.io</span><span lang="en">.io</span></span></div>
   <h3><span lang="tr">Feromon.io</span><span lang="en">Pheromone.io</span></h3>
   <p><span lang="tr">Koku izi çiz, karınca kolonini büyüt, rakip kolonileri alt et!</span><span lang="en">Draw scent trails, grow your ant colony and defeat rival colonies!</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Feromon.io: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/v53ujc57c5qfpv" target="_blank" rel="noopener" data-g="rahat" data-ad="1 dakikada müze one minute museum">
   <div class="kapak"><img src="img/1-dakikada-muze.webp" data-en-src="img/1-dakikada-muze-en.webp" alt="1 Dakikada Müze" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Kazı</span><span lang="en">Dig</span></span></div>
   <h3><span lang="tr">1 Dakikada Müze</span><span lang="en">One Minute Museum</span></h3>
   <p><span lang="tr">Toprağın altındaki 40 gerçek eseri kaz, kırmadan çıkar, kendi müzeni kur!</span><span lang="en">Dig up 40 real artifacts, recover them without breaking them and build your own museum!</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="1 Dakikada Müze: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/lwexff4hibpnfr" target="_blank" rel="noopener" data-g="rahat" data-ad="simit tezgâhı simit stand">
   <div class="kapak"><img src="img/simit-tezgahi.webp" data-en-src="img/simit-tezgahi-en.webp" alt="Simit Tezgâhı" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Zaman yönetimi</span><span lang="en">Time management</span></span></div>
   <h3><span lang="tr">Simit Tezgâhı</span><span lang="en">Simit Stand</span></h3>
   <p><span lang="tr">Sabah kalabalığı geldi! Simit, çay ve poğaça sat, siparişleri yetiştir, tezgâhını büyüt.</span><span lang="en">The morning rush is here! Serve simit, tea and pastries, keep up with orders and grow your stand.</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Simit Tezgâhı: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/6m5jk67nmjb4qb" target="_blank" rel="noopener" data-g="gizem" data-ad="kayıp eşya bürosu lost property office">
   <div class="kapak"><img src="img/kayip-esya-burosu.webp" data-en-src="img/kayip-esya-burosu-en.webp" alt="Kayıp Eşya Bürosu" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Bulmaca</span><span lang="en">Puzzle</span></span></div>
   <h3><span lang="tr">Kayıp Eşya Bürosu</span><span lang="en">Lost Property Office</span></h3>
   <p><span lang="tr">Kayıp eşya bürosunda memursun: sorular sor, ipuçlarını karşılaştır, eşyayı gerçek sahibine ver, sahtekârları yakala!</span><span lang="en">You run the lost property office: ask questions, compare clues, return items to their real owners and catch impostors!</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Kayıp Eşya Bürosu: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/kpyhozx566rbbu" target="_blank" rel="noopener" data-g="refleks" data-ad="kat kat apartman floor by floor">
   <div class="kapak"><img src="img/kat-kat-apartman.webp" data-en-src="img/kat-kat-apartman-en.webp" alt="Kat Kat Apartman" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Beceri</span><span lang="en">Skill</span></span></div>
   <h3><span lang="tr">Kat Kat Apartman</span><span lang="en">Floor by Floor</span></h3>
   <p><span lang="tr">Vinçten katları bırak, dengede tut, depreme dayanıklı apartmanlar yap!</span><span lang="en">Drop floors from the crane, keep them balanced and build quake-proof towers!</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Kat Kat Apartman: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/wvfozhgblupe3q" target="_blank" rel="noopener" data-g="rahat" data-ad="patili yuva paw haven">
   <div class="kapak"><img src="img/patili-yuva.webp" data-en-src="img/patili-yuva-en.webp" alt="Patili Yuva" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Eşleştirme</span><span lang="en">Matching</span></span></div>
   <h3><span lang="tr">Patili Yuva</span><span lang="en">Paw Haven</span></h3>
   <p><span lang="tr">Barınaktaki her dosta doğru yuvayı bul! Ziyaretçileri dinle, soru sor, mutlu eşleşmeler yap.</span><span lang="en">Find the right home for every shelter friend! Listen to visitors, ask questions and make happy matches.</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Patili Yuva: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/vrjk3yzfbiawku" target="_blank" rel="noopener" data-g="rahat" data-ad="dolmuş şoförü minibus driver">
   <div class="kapak"><img src="img/dolmus-soforu.webp" data-en-src="img/dolmus-soforu-en.webp" alt="Dolmuş Şoförü" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Sürüş</span><span lang="en">Driving</span></span></div>
   <h3><span lang="tr">Dolmuş Şoförü</span><span lang="en">Minibus Driver</span></h3>
   <p><span lang="tr">Trafikte ilerle, duraklardan yolcu al, &quot;müsait bir yerde&quot; indir. Kaza yapma, hattı zamanında bitir!</span><span lang="en">Weave through traffic, pick up passengers at stops and drop them off on request. Avoid crashes and finish the route on time!</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Dolmuş Şoförü: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/qz56vihfnsg5xu" target="_blank" rel="noopener" data-g="gizem" data-ad="emanet görevlisi luggage keeper">
   <div class="kapak"><img src="img/emanet-gorevlisi.webp" data-en-src="img/emanet-gorevlisi-en.webp" alt="Emanet Görevlisi" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Hafıza</span><span lang="en">Memory</span></span></div>
   <h3><span lang="tr">Emanet Görevlisi</span><span lang="en">Luggage Keeper</span></h3>
   <p><span lang="tr">Otogarda ve havalimanında kaybolan eşyaları sahiplerine kavuştur! Etiketlere bak, yüzleri hatırla, sahtekârı yakala.</span><span lang="en">Reunite items lost at the bus station and airport with their owners! Check the tags, remember faces, catch impostors.</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Emanet Görevlisi: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/ugoa2neygokx57" target="_blank" rel="noopener" data-g="gizem" data-ad="kim yazdı? who wrote it?">
   <div class="kapak"><img src="img/kim-yazdi.webp" data-en-src="img/kim-yazdi-en.webp" alt="Kim Yazdı?" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Bulmaca</span><span lang="en">Puzzle</span></span></div>
   <h3><span lang="tr">Kim Yazdı?</span><span lang="en">Who Wrote It?</span></h3>
   <p><span lang="tr">Ofiste imzasız notlar dolaşıyor! Mürekkep, el yazısı, kâğıt ve lekelerden notu kimin yazdığını bul.</span><span lang="en">Unsigned notes are going around! Use the ink, handwriting, paper and stains to find who wrote them.</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Kim Yazdı?: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/uhxwdykek2quuf" target="_blank" rel="noopener" data-g="rahat" data-ad="ebru ustası ebru master">
   <div class="kapak"><img src="img/ebru-ustasi.webp" data-en-src="img/ebru-ustasi-en.webp" alt="Ebru Ustası" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Sanat</span><span lang="en">Art</span></span></div>
   <h3><span lang="tr">Ebru Ustası</span><span lang="en">Ebru Master</span></h3>
   <p><span lang="tr">Suya boya damlat, tarak ve bizle geleneksel ebru desenleri yap. Rahatlatıcı ve gerçekçi!</span><span lang="en">Drop paint on water and pull traditional Turkish marbling patterns with comb and stylus. Relaxing and realistic!</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Ebru Ustası: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/2zczyaxnm4hufb" target="_blank" rel="noopener" data-g="refleks" data-ad="ters çekim gravity switch">
   <div class="kapak"><img src="img/ters-cekim.webp" data-en-src="img/ters-cekim-en.webp" alt="Ters Çekim" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Refleks</span><span lang="en">Reflex</span></span></div>
   <h3><span lang="tr">Ters Çekim</span><span lang="en">Gravity Switch</span></h3>
   <p><span lang="tr">Dokun, yerçekimini çevir, koş! Tavanla zemin arasında atlayarak dikenlerden, boşluklardan ve testerelerden kaç.</span><span lang="en">Tap, flip gravity, run! Switch between floor and ceiling to dodge spikes, gaps and saws.</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Ters Çekim: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/pec3rbhgkfkuai" target="_blank" rel="noopener" data-g="refleks" data-ad="dokunma! don&#x27;t touch">
   <div class="kapak"><img src="img/dokunma.webp" data-en-src="img/dokunma-en.webp" alt="Dokunma!" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Refleks</span><span lang="en">Reflex</span></span></div>
   <h3><span lang="tr">Dokunma!</span><span lang="en">Don&#x27;t Touch</span></h3>
   <p><span lang="tr">Kaç, sıyrıl, hayatta kal! Neon engellere dokunmadan en uzun süre dayan, rekorunu kır.</span><span lang="en">Move, dodge, survive! Avoid the neon hazards as long as you can and beat your record.</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Dokunma!: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/g2a23oycocvgy3" target="_blank" rel="noopener" data-g="refleks" data-ad="gölge kopya shadow copy">
   <div class="kapak"><img src="img/golge-kopya.webp" data-en-src="img/golge-kopya-en.webp" alt="Gölge Kopya" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Refleks</span><span lang="en">Reflex</span></span></div>
   <h3><span lang="tr">Gölge Kopya</span><span lang="en">Shadow Copy</span></h3>
   <p><span lang="tr">Gölgen seni takip ediyor! Geçtiğin yolu birkaç saniye geriden izleyen gölgelerine değme, durma, ışıkları topla.</span><span lang="en">Your shadow is following you! Avoid the shadows that retrace your path a few seconds behind, keep moving and collect the lights.</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Gölge Kopya: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/hu2jqiv6ebi3dk" target="_blank" rel="noopener" data-g="refleks" data-ad="bir saniye one second">
   <div class="kapak"><img src="img/bir-saniye.webp" data-en-src="img/bir-saniye-en.webp" alt="Bir Saniye" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Refleks</span><span lang="en">Reflex</span></span></div>
   <h3><span lang="tr">Bir Saniye</span><span lang="en">One Second</span></h3>
   <p><span lang="tr">Bir saniye, bir görev, hata yok! 14 hızlı mini görevi art arda geç, rekorunu kır.</span><span lang="en">One second, one challenge, no mistakes! Clear 14 kinds of quick mini-challenges in a row and beat your record.</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Bir Saniye: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart" href="https://playgama.com/game/yhjnkhzck6wnry" target="_blank" rel="noopener" data-g="refleks" data-ad="tam zamanında perfect timing">
   <div class="kapak"><img src="img/tam-zamaninda.webp" data-en-src="img/tam-zamaninda-en.webp" alt="Tam Zamanında" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">Refleks</span><span lang="en">Reflex</span></span></div>
   <h3><span lang="tr">Tam Zamanında</span><span lang="en">Perfect Timing</span></h3>
   <p><span lang="tr">Bekle, odaklan, tam anında dokun! İbre parlak bölgeye geldiği an vur, MÜKEMMEL serileri yakala.</span><span lang="en">Wait, focus, hit the perfect moment! Tap when the needle reaches the glowing zone and chain PERFECT streaks.</span></p>
-  <span class="oyna"><span lang="tr">Oyna</span><span lang="en">Play</span><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
+  <span class="oyna" aria-label="Tam Zamanında: Playgama"><span lang="tr">Oyna</span><span lang="en">Play</span><small>Playgama ↗</small><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg></span>
 </a>
 <a class="kart bekle" aria-disabled="true" data-g="io" data-ad="galakti̇k.io galaktik.io">
   <div class="kapak"><img src="img/galaktik-io.webp" data-en-src="img/galaktik-io-en.webp" alt="GALAKTİK.io" width="480" height="480" loading="lazy" decoding="async"><span class="tur"><span lang="tr">.io</span><span lang="en">.io</span></span></div>
@@ -505,6 +564,19 @@ footer a:hover{color:var(--saffron)}
   </div>
 </section>
 
+<section class="bolum" id="nerede">
+  <div class="kap">
+    <div class="bas belir"><div><span class="ust-yazi"><span lang="tr">Nerede oynanır?</span><span lang="en">Where to play</span></span><h2><span lang="tr">Oyunlarımız portallarda.</span><span lang="en">Our games live on portals.</span></h2></div>
+    <p><span lang="tr">Oyunlarımızı güvenilir oyun portallarında yayınlıyoruz. Bir oyuna dokunduğunda, oynadığın portal yeni sekmede açılır.</span><span lang="en">We publish our games on trusted game portals. Tap a game and it opens on the portal in a new tab.</span></p></div>
+    <div class="portallar">
+      <a class="portal belir" href="#oyunlar"><span class="durum yesil"><span lang="tr">Yayında</span><span lang="en">Live</span></span><h3>Playgama</h3><p><span lang="tr">20 oyunumuz Playgama'da, hemen oynanabilir.</span><span lang="en">20 of our games are live on Playgama.</span></p><span class="git"><span lang="tr">Oyunlara git →</span><span lang="en">See the games →</span></span></a>
+      <div class="portal belir"><span class="durum sari"><span lang="tr">İncelemede</span><span lang="en">In review</span></span><h3>Y8</h3><p><span lang="tr">İlk oyunlarımız portalın incelemesinde.</span><span lang="en">Our first games are being reviewed.</span></p></div>
+      <div class="portal belir"><span class="durum sari"><span lang="tr">İncelemede</span><span lang="en">In review</span></span><h3>GameMonetize</h3><p><span lang="tr">İlk oyunlarımız portalın incelemesinde.</span><span lang="en">Our first games are being reviewed.</span></p></div>
+      <div class="portal belir"><span class="durum gri"><span lang="tr">Yakında</span><span lang="en">Coming soon</span></span><h3>CrazyGames</h3><p><span lang="tr">Başvurumuz sürüyor.</span><span lang="en">Our application is in progress.</span></p></div>
+    </div>
+  </div>
+</section>
+
 <section class="bolum mobil" id="mobil">
   <div class="kap">
     <div class="kutu belir">
@@ -545,6 +617,7 @@ footer a:hover{color:var(--saffron)}
       <div><h4><span lang="tr">Keşfet</span><span lang="en">Explore</span></h4><ul>
         <li><a href="#one-cikan"><span lang="tr">Öne çıkanlar</span><span lang="en">Featured</span></a></li>
         <li><a href="#oyunlar"><span lang="tr">Tüm oyunlar</span><span lang="en">All games</span></a></li>
+        <li><a href="#nerede"><span lang="tr">Nerede oynanır?</span><span lang="en">Where to play</span></a></li>
         <li><a href="#mobil"><span lang="tr">Mobil</span><span lang="en">Mobile</span></a></li></ul></div>
       <div><h4><span lang="tr">Stüdyo</span><span lang="en">Studio</span></h4><ul>
         <li><a href="#studyo"><span lang="tr">Hakkımızda</span><span lang="en">About</span></a></li>
@@ -554,6 +627,8 @@ footer a:hover{color:var(--saffron)}
   </div>
 </footer>
 
+<button class="yukari" id="yukari" aria-label="Yukarı çık / Back to top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://ismet2022can-dev.github.io/orgu-games/#org", "name": "Örgü Games", "url": "https://ismet2022can-dev.github.io/orgu-games/", "logo": "https://ismet2022can-dev.github.io/orgu-games/img/logo.webp"}, {"@type": "WebSite", "name": "Örgü Games", "url": "https://ismet2022can-dev.github.io/orgu-games/", "inLanguage": ["tr", "en"], "publisher": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}}, {"@type": "ItemList", "name": "Örgü Games", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "VideoGame", "name": "Meow Town", "alternateName": "Miyav Kasabası", "url": "https://playgama.com/game/i3wtgb7nywcc7f", "image": "https://ismet2022can-dev.github.io/orgu-games/img/miyav-kasabasi-en.webp", "description": "Merge matching cats, discover 24 breeds, let your cats earn coins and grow your town. Even while you are away!", "genre": "Merge", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "VideoGame", "name": "Coral Cove", "alternateName": "Mercan Koyu", "url": "https://playgama.com/game/eay6dmhardi3hr", "image": "https://ismet2022can-dev.github.io/orgu-games/img/mercan-koyu-en.webp", "description": "Merge fish, discover 24 sea creatures and grow your cove with corals. Earn coins even while you are away!", "genre": "Merge", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "VideoGame", "name": "Snowball.io", "alternateName": "Kartopu.io", "url": "https://playgama.com/game/w4riktf7w4kv33", "image": "https://ismet2022can-dev.github.io/orgu-games/img/kartopu-io-en.webp", "description": "Roll your snowball, grow and push your rivals off the island!", "genre": ".io", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "VideoGame", "name": "Bee Swarm.io", "alternateName": "Arı Sürüsü.io", "url": "https://playgama.com/game/53d5l7ztbw3tuy", "image": "https://ismet2022can-dev.github.io/orgu-games/img/ari-surusu-io-en.webp", "description": "Paint the flowers, grow your swarm, swallow smaller swarms. Run from the big ones!", "genre": ".io", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "VideoGame", "name": "Echo.io", "alternateName": "Yankı.io", "url": "https://playgama.com/game/5u4aqxy7ij6ev4", "image": "https://ismet2022can-dev.github.io/orgu-games/img/yanki-io-en.webp", "description": "See with your echo in a dark cave, collect crystals, grow. But every echo gives you away.", "genre": ".io", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "VideoGame", "name": "Pheromone.io", "alternateName": "Feromon.io", "url": "https://playgama.com/game/yk56tosvgrl225", "image": "https://ismet2022can-dev.github.io/orgu-games/img/feromon-io-en.webp", "description": "Draw scent trails, grow your ant colony and defeat rival colonies!", "genre": ".io", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "VideoGame", "name": "One Minute Museum", "alternateName": "1 Dakikada Müze", "url": "https://playgama.com/game/v53ujc57c5qfpv", "image": "https://ismet2022can-dev.github.io/orgu-games/img/1-dakikada-muze-en.webp", "description": "Dig up 40 real artifacts, recover them without breaking them and build your own museum!", "genre": "Dig", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "VideoGame", "name": "Simit Stand", "alternateName": "Simit Tezgâhı", "url": "https://playgama.com/game/lwexff4hibpnfr", "image": "https://ismet2022can-dev.github.io/orgu-games/img/simit-tezgahi-en.webp", "description": "The morning rush is here! Serve simit, tea and pastries, keep up with orders and grow your stand.", "genre": "Time management", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "VideoGame", "name": "Lost Property Office", "alternateName": "Kayıp Eşya Bürosu", "url": "https://playgama.com/game/6m5jk67nmjb4qb", "image": "https://ismet2022can-dev.github.io/orgu-games/img/kayip-esya-burosu-en.webp", "description": "You run the lost property office: ask questions, compare clues, return items to their real owners and catch impostors!", "genre": "Puzzle", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "VideoGame", "name": "Floor by Floor", "alternateName": "Kat Kat Apartman", "url": "https://playgama.com/game/kpyhozx566rbbu", "image": "https://ismet2022can-dev.github.io/orgu-games/img/kat-kat-apartman-en.webp", "description": "Drop floors from the crane, keep them balanced and build quake-proof towers!", "genre": "Skill", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "VideoGame", "name": "Paw Haven", "alternateName": "Patili Yuva", "url": "https://playgama.com/game/wvfozhgblupe3q", "image": "https://ismet2022can-dev.github.io/orgu-games/img/patili-yuva-en.webp", "description": "Find the right home for every shelter friend! Listen to visitors, ask questions and make happy matches.", "genre": "Matching", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 12, "item": {"@type": "VideoGame", "name": "Minibus Driver", "alternateName": "Dolmuş Şoförü", "url": "https://playgama.com/game/vrjk3yzfbiawku", "image": "https://ismet2022can-dev.github.io/orgu-games/img/dolmus-soforu-en.webp", "description": "Weave through traffic, pick up passengers at stops and drop them off on request. Avoid crashes and finish the route on time!", "genre": "Driving", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 13, "item": {"@type": "VideoGame", "name": "Luggage Keeper", "alternateName": "Emanet Görevlisi", "url": "https://playgama.com/game/qz56vihfnsg5xu", "image": "https://ismet2022can-dev.github.io/orgu-games/img/emanet-gorevlisi-en.webp", "description": "Reunite items lost at the bus station and airport with their owners! Check the tags, remember faces, catch impostors.", "genre": "Memory", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 14, "item": {"@type": "VideoGame", "name": "Who Wrote It?", "alternateName": "Kim Yazdı?", "url": "https://playgama.com/game/ugoa2neygokx57", "image": "https://ismet2022can-dev.github.io/orgu-games/img/kim-yazdi-en.webp", "description": "Unsigned notes are going around! Use the ink, handwriting, paper and stains to find who wrote them.", "genre": "Puzzle", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 15, "item": {"@type": "VideoGame", "name": "Ebru Master", "alternateName": "Ebru Ustası", "url": "https://playgama.com/game/uhxwdykek2quuf", "image": "https://ismet2022can-dev.github.io/orgu-games/img/ebru-ustasi-en.webp", "description": "Drop paint on water and pull traditional Turkish marbling patterns with comb and stylus. Relaxing and realistic!", "genre": "Art", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 16, "item": {"@type": "VideoGame", "name": "Gravity Switch", "alternateName": "Ters Çekim", "url": "https://playgama.com/game/2zczyaxnm4hufb", "image": "https://ismet2022can-dev.github.io/orgu-games/img/ters-cekim-en.webp", "description": "Tap, flip gravity, run! Switch between floor and ceiling to dodge spikes, gaps and saws.", "genre": "Reflex", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 17, "item": {"@type": "VideoGame", "name": "Don't Touch", "alternateName": "Dokunma!", "url": "https://playgama.com/game/pec3rbhgkfkuai", "image": "https://ismet2022can-dev.github.io/orgu-games/img/dokunma-en.webp", "description": "Move, dodge, survive! Avoid the neon hazards as long as you can and beat your record.", "genre": "Reflex", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 18, "item": {"@type": "VideoGame", "name": "Shadow Copy", "alternateName": "Gölge Kopya", "url": "https://playgama.com/game/g2a23oycocvgy3", "image": "https://ismet2022can-dev.github.io/orgu-games/img/golge-kopya-en.webp", "description": "Your shadow is following you! Avoid the shadows that retrace your path a few seconds behind, keep moving and collect the lights.", "genre": "Reflex", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 19, "item": {"@type": "VideoGame", "name": "One Second", "alternateName": "Bir Saniye", "url": "https://playgama.com/game/hu2jqiv6ebi3dk", "image": "https://ismet2022can-dev.github.io/orgu-games/img/bir-saniye-en.webp", "description": "One second, one challenge, no mistakes! Clear 14 kinds of quick mini-challenges in a row and beat your record.", "genre": "Reflex", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}, {"@type": "ListItem", "position": 20, "item": {"@type": "VideoGame", "name": "Perfect Timing", "alternateName": "Tam Zamanında", "url": "https://playgama.com/game/yhjnkhzck6wnry", "image": "https://ismet2022can-dev.github.io/orgu-games/img/tam-zamaninda-en.webp", "description": "Wait, focus, hit the perfect moment! Tap when the needle reaches the glowing zone and chain PERFECT streaks.", "genre": "Reflex", "gamePlatform": "Web browser", "applicationCategory": "Game", "inLanguage": ["tr", "en"], "author": {"@id": "https://ismet2022can-dev.github.io/orgu-games/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}}]}]}</script>
 <script>
 (function(){
   var H=document.documentElement,K='gdDil';
@@ -581,7 +656,30 @@ footer a:hover{color:var(--saffron)}
 
   // Üst bar gölgesi
   var U=document.getElementById('ust');
-  addEventListener('scroll',function(){U.classList.toggle('golge',scrollY>8)},{passive:true});
+  var Y=document.getElementById('yukari');
+  addEventListener('scroll',function(){U.classList.toggle('golge',scrollY>8);Y.classList.toggle('gor',scrollY>900)},{passive:true});
+  Y.onclick=function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+
+  // Şiş imleç: her tıklamada iki şiş çaprazlanır ve bir ilmek örülür
+  if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var renk=['#F2B134','#0B6E6E','#E2725B','#F7D6B1'],ri=0;
+    addEventListener('pointerdown',function(e){
+      if(e.button!==0)return;
+      var c=renk[ri++%renk.length],d=document.createElement('div');d.className='ilmek';d.setAttribute('aria-hidden','true');
+      d.style.left=e.clientX+'px';d.style.top=e.clientY+'px';
+      d.innerHTML='<svg width="64" height="64" viewBox="0 0 64 64"><g stroke-linecap="round"><g class="s1"><path d="M32 8v40" stroke="#052a2a" stroke-width="5"/><path d="M32 8v40" stroke="#F2B134" stroke-width="3"/><circle cx="32" cy="50" r="3.6" fill="#F2B134" stroke="#052a2a" stroke-width="1.5"/></g><g class="s2"><path d="M32 8v40" stroke="#052a2a" stroke-width="5"/><path d="M32 8v40" stroke="#0B6E6E" stroke-width="3"/><circle cx="32" cy="50" r="3.6" fill="#0B6E6E" stroke="#052a2a" stroke-width="1.5"/></g></g><path class="il" d="M22 22c4 6 8 9 10 14 2-5 6-8 10-14-4-1-7 1-10 5-3-4-6-6-10-5z" fill="none" stroke="'+c+'" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/></svg>';
+      document.body.appendChild(d);
+      requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('carp')})});
+      setTimeout(function(){d.classList.add('git')},420);
+      setTimeout(function(){d.remove()},900);
+    },{passive:true});
+  }
+  // Mobil menü
+  var M=document.getElementById('hamb');
+  function kapat(){U.classList.remove('acik');M.setAttribute('aria-expanded','false')}
+  M.onclick=function(){var a=!U.classList.contains('acik');U.classList.toggle('acik',a);M.setAttribute('aria-expanded',a)};
+  document.querySelectorAll('#mmenu a').forEach(function(a){a.addEventListener('click',kapat)});
+  addEventListener('keydown',function(e){if(e.key==='Escape')kapat()});
 
   // Belirme
   var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('gor');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
@@ -604,7 +702,7 @@ footer a:hover{color:var(--saffron)}
   C.forEach(function(c){c.onclick=function(){f=c.dataset.f;C.forEach(function(x){x.classList.toggle('acik',x===c)});suz()}});
 
   // Şansıma
-  document.getElementById('sans').onclick=function(){var k=Kt[Math.floor(Math.random()*Kt.length)];location.href=k.href};
+  document.getElementById('sans').onclick=function(){var L=document.querySelectorAll('a.kart[href]');var k=L[Math.floor(Math.random()*L.length)];window.open(k.href,'_blank','noopener')};
 })();
 </script>
 </body>
