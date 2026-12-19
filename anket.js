@@ -1,10 +1,10 @@
 /* Örgü Games · oyun sonrası kısa anket / short post-game survey
-   Oyuncu bir oyuna tıklar; siteye geri döndüğünde (en az 20 sn sonra) "Nasıldı?" kartı çıkar.
+   Oyuncu bir oyuna tıklar; siteye geri döndüğünde (en az 5 sn sonra) "Nasıldı?" kartı çıkar.
    Cevaplar Google Formlar'a isimsiz gider. Kişisel bilgi istenmez, çerez kullanılmaz. */
 (function () {
   var FORM = 'https://docs.google.com/forms/d/e/1FAIpQLScdXDWGIOu2uMuoNetH65mcQ_ZkvttJLHyouWlSZVAbgPSQ8A/formResponse';
   var E = { oyun: 'entry.944310603', puan: 'entry.592960990', yorum: 'entry.1000536467', dil: 'entry.1416813038' };
-  var BEK = 'orguAnketBek', CEV = 'orguAnketCevap', ENAZ = 20000, ENCOK = 6 * 3600 * 1000;
+  var BEK = 'orguAnketBek', CEV = 'orguAnketCevap', ENAZ = 5000, ENCOK = 6 * 3600 * 1000;
   function al(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } }
   function koy(k, v) { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function dil() { return (document.documentElement.lang || 'tr').indexOf('en') === 0 ? 'en' : 'tr'; }
