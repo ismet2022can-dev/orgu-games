@@ -14,6 +14,9 @@
 
 ## Oyunlar / Games
 
+- [Geçit](https://oyun.candiscovery.com/gecit/)
+- [Öksürük](https://oyun.candiscovery.com/oksuruk/)
+- [Karaca Fırını](https://oyun.candiscovery.com/karaca-firini/)
 - [1 Dakikada Müze](https://oyun.candiscovery.com/1-dakikada-muze/)
 - [Arı Sürüsü.io](https://oyun.candiscovery.com/ari-surusu-io/)
 - [Bir Saniye](https://oyun.candiscovery.com/bir-saniye/)
@@ -35,7 +38,7 @@
 - [Simit Tezgâhı](https://oyun.candiscovery.com/simit-tezgahi/)
 - [Son Dosya](https://oyun.candiscovery.com/son-dosya/)
 - [Son Sığınak](https://oyun.candiscovery.com/son-siginak/)
-- [Son Sığınak](https://oyun.candiscovery.com/son-sinyal/)
+- [Son Sinyal](https://oyun.candiscovery.com/son-sinyal/)
 - [Tam Zamanında](https://oyun.candiscovery.com/tam-zamaninda/)
 - [Ters Çekim](https://oyun.candiscovery.com/ters-cekim/)
 - [Yankı.io](https://oyun.candiscovery.com/yanki-io/)
