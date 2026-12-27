@@ -1,0 +1,41 @@
+{
+ "name": "İki Yaka",
+ "short_name": "İki Yaka",
+ "description": "İki kişi, iki ip, tek köprü. Aynı telefonda birlikte örün.",
+ "lang": "tr",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "id": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "any",
+ "background_color": "#1c1612",
+ "theme_color": "#1c1612",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "ikon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "ikon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "ikon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

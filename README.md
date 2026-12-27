@@ -42,6 +42,10 @@
 - [Tam Zamanında](https://oyun.candiscovery.com/tam-zamaninda/)
 - [Ters Çekim](https://oyun.candiscovery.com/ters-cekim/)
 - [Yankı.io](https://oyun.candiscovery.com/yanki-io/)
+- [İki Yaka](https://oyun.candiscovery.com/iki-yaka/)
+- [Sökük](https://oyun.candiscovery.com/sokuk/)
+- [Üç Anahtar](https://oyun.candiscovery.com/uc-anahtar/)
+- [Yarım Harita](https://oyun.candiscovery.com/yarim-harita/)
 
 ## Gizlilik / Privacy
 
