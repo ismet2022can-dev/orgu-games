@@ -54,4 +54,4 @@ Games collect no personal data; progress is stored only on your device.
 
 ---
 
-© 2026 Örgü Games · Tüm hakları saklıdır / All rights reserved. Oyunların kodu, görselleri ve sesleri izinsiz kopyalanamaz, değiştirilemez ve yayınlanamaz.
+© 2027 Örgü Games · Tüm hakları saklıdır / All rights reserved. Oyunların kodu, görselleri ve sesleri izinsiz kopyalanamaz, değiştirilemez ve yayınlanamaz.
